@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoBottle Exchange</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>EcoBottle Exchange</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#how">How It Works</a>
+            <a href="#drop">Drop Points</a>
+        </nav>
+    </header>
+    
+    <!--Hero-->
+
+    <section id="home" class="hero">
+        <h1>Ubah Botol Menjadi Rupiah dan Produk Ramah Lingkungan</h1>
+    </section>
+
+    <div class="container">
+        <div class="calculator">
+            <h2>Kalkulator Botol</h2>
+            <p>Masukkan jumlah botol Anda = </p>
+            <p>Harga 1 Botol = Rp. 5000</p>
+            <input type="number" id="bottleInput" placeholder="Jumlah Botol">
+            <button onclick="calculateValue()">Hitung</button>
+            <div class="result" id="resultText"></div>
+        </div>
+    </div>
+
+    <div class="stats">
+        <div class="card">
+            <h3>10,000 +</h3>
+            <p>Jumlah Botol yang Terkumpul</p>
+        </div>
+        <div class="card">
+            <h3>500 KG</h3>
+            <p>Jumlah Plastik yang Didaur Ulang</p>
+        </div>
+        <div class="card">
+            <h3>1 Ton</h3>
+            <p>Jumlah Botol yang Terkumpul</p>
+        </div>
+    </div>
+
+    <section id = "how" class="container">
+        <h2>How It Works</h2>
+        <p>3 Langkah mudah untuk mengubah sebuah botol plastik menjadi uang</p>
+        <p>dan menjadi sebuah produk ramah lingkungan</p>
+        <div class="steps">
+            <div class="step">
+                <h3>1. Kumpulkan</h3>
+                <p>Kumpulkan botol plastik bekas di sekitar lingkungan kamu</p>
+            </div>
+            <div class="step">
+                <h3>2. Tukarkan</h3>
+                <p>Bawa botol ke outlet terdekat untuk ditukar menjadi uang poin digital</p>
+            </div>
+            <div class="step">
+                <h3>3. Daur Ulang</h3>
+                <p>Nanti botolnya akan diproses menjadi produk baru lain yang bermanfaat</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="drop" class="container">
+        <h2>Drop Points</h2>
+        <p>Cari lokasi terdekat untuk menukar botol Anda disini:</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d952.6793523735824!2d106.69422316955263!3d-6.312928399604778!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69e5773f02a2d9%3A0xd59dd914a36dcdde!2sAl-Wildan%20Islamic%20School%203%20BSD%20City!5e1!3m2!1sen!2sid!4v1759744508378!5m2!1sen!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    <script src="script.js"></script>
+        
+</body>
+</html>
